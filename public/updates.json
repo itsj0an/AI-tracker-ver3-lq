@@ -383,6 +383,60 @@
     "链接": "https://www.anthropic.com/news/roadshow-launch"
   },
   {
+    "标题": "How we got Gemini back to the frontier",
+    "发布方": "Google",
+    "日期": "2026-12-22",
+    "地区": "海外",
+    "类型": "模型升级",
+    "来源": "Google Blog",
+    "来源类型": "官方",
+    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
+    "标签": [
+      "Google",
+      "AI",
+      "Gemini",
+      "模型升级"
+    ],
+    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
+    "链接": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+  },
+  {
+    "标题": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+    "发布方": "Google",
+    "日期": "2026-12-22",
+    "地区": "海外",
+    "类型": "模型升级",
+    "来源": "Google Blog",
+    "来源类型": "官方",
+    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
+    "标签": [
+      "Google",
+      "AI",
+      "Gemini",
+      "模型升级"
+    ],
+    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
+    "链接": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/"
+  },
+  {
+    "标题": "Bringing real-time security oversight to AI agents",
+    "发布方": "Google",
+    "日期": "2026-12-22",
+    "地区": "海外",
+    "类型": "Agent",
+    "来源": "Google Blog",
+    "来源类型": "官方",
+    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
+    "标签": [
+      "Google",
+      "AI",
+      "Gemini",
+      "Agent"
+    ],
+    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
+    "链接": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
+  },
+  {
     "标题": "70 of our most helpful tips and prompts of 2026",
     "发布方": "Google",
     "日期": "2026-12-22",
@@ -504,6 +558,23 @@
     "链接": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
   },
   {
+    "标题": "Balance lead volume and lead quality in your Google Ads campaigns.",
+    "发布方": "Google",
+    "日期": "2026-12-22",
+    "地区": "海外",
+    "类型": "模型升级",
+    "来源": "Google Blog",
+    "来源类型": "官方",
+    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
+    "标签": [
+      "Google",
+      "AI",
+      "模型升级"
+    ],
+    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
+    "链接": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/"
+  },
+  {
     "标题": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "发布方": "Google",
     "日期": "2026-12-22",
@@ -520,23 +591,6 @@
     ],
     "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
     "链接": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-  },
-  {
-    "标题": "Balance lead volume and lead quality in your Google Ads campaigns.",
-    "发布方": "Google",
-    "日期": "2026-12-22",
-    "地区": "海外",
-    "类型": "模型升级",
-    "来源": "Google Blog",
-    "来源类型": "官方",
-    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
-    "标签": [
-      "Google",
-      "AI",
-      "模型升级"
-    ],
-    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
-    "链接": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/"
   },
   {
     "标题": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
@@ -589,59 +643,6 @@
     ],
     "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
     "链接": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
-  },
-  {
-    "标题": "Providing schools and parents controls for AI products",
-    "发布方": "Google",
-    "日期": "2026-12-22",
-    "地区": "海外",
-    "类型": "模型升级",
-    "来源": "Google Blog",
-    "来源类型": "官方",
-    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
-    "标签": [
-      "Google",
-      "AI",
-      "模型升级"
-    ],
-    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
-    "链接": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
-  },
-  {
-    "标题": "Advancing frontier cyber defense with Gemini Titanium",
-    "发布方": "Google",
-    "日期": "2026-12-22",
-    "地区": "海外",
-    "类型": "模型升级",
-    "来源": "Google Blog",
-    "来源类型": "官方",
-    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
-    "标签": [
-      "Google",
-      "AI",
-      "Gemini",
-      "模型升级"
-    ],
-    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
-    "链接": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-  },
-  {
-    "标题": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
-    "发布方": "Google",
-    "日期": "2026-12-22",
-    "地区": "海外",
-    "类型": "模型升级",
-    "来源": "Google Blog",
-    "来源类型": "官方",
-    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
-    "标签": [
-      "Google",
-      "AI",
-      "Gemini",
-      "模型升级"
-    ],
-    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
-    "链接": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/"
   },
   {
     "标题": "FEATURED",
@@ -763,7 +764,24 @@
     "链接": "https://ai.meta.com/blog/alta-daily-fashion-app-segment-anything/"
   },
   {
-    "标题": "Mistral 5. Nano and Flash",
+    "标题": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "发布方": "Mistral",
+    "日期": "2026-12-22",
+    "地区": "海外",
+    "类型": "产品发布",
+    "来源": "Mistral News",
+    "来源类型": "官方",
+    "一句话摘要": "Mistral 发布模型、产品或公司相关动态。",
+    "标签": [
+      "Mistral",
+      "海外AI",
+      "产品发布"
+    ],
+    "追踪价值总结": "适合补充观察海外模型公司的产品推进、开源策略和企业化方向。",
+    "链接": "https://mistral.ai/news/mistral-discovery/"
+  },
+  {
+    "标题": "Research Mistral 5. Nano and Flash December 17, 2026 By Mistral",
     "发布方": "Mistral",
     "日期": "2026-12-22",
     "地区": "海外",
@@ -999,22 +1017,5 @@
     ],
     "追踪价值总结": "适合补充观察海外模型公司的产品推进、开源策略和企业化方向。",
     "链接": "https://mistral.ai/news/hallo-deutschland/"
-  },
-  {
-    "标题": "Company Mistral and Mozilla are bringing open, private and multilingual AI to your web browser Mozilla and Mistral are partnering to bring open, private and multilingual AI to Firefox Smart Window. September 16, 2026 By Mistral and Mozilla",
-    "发布方": "Mistral",
-    "日期": "2026-12-22",
-    "地区": "海外",
-    "类型": "产品发布",
-    "来源": "Mistral News",
-    "来源类型": "官方",
-    "一句话摘要": "Mistral 发布模型、产品或公司相关动态。",
-    "标签": [
-      "Mistral",
-      "海外AI",
-      "产品发布"
-    ],
-    "追踪价值总结": "适合补充观察海外模型公司的产品推进、开源策略和企业化方向。",
-    "链接": "https://mistral.ai/news/mistral-x-mozilla/"
   }
 ]
